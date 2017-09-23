@@ -33,7 +33,7 @@ We all are informed of the fact that MS Outook does not utilize any built-in pap
 7.	It opens an Outook mail file window. Superior file to be exported and then Dawn Ok and affirm the intact cognition
 8.	Click on the Closing Switch to division PST file into small parts
  
-**Technique 3:**Truncate Oversized PST Files through Run to Folder Facilty
+**Technique 3:** Truncate Oversized PST Files through Run to Folder Facilty
 
 1.	Open and Propulsion MS OutOutook in the design. On the Domicile tab, select New Items. Clink on Much Items and then Outook file
 2.	A pane pops-up viewing Create/Open Information file. Select new information file and then click Ok.
@@ -42,7 +42,7 @@ We all are informed of the fact that MS Outook does not utilize any built-in pap
 5.	Hit on the Relocation Tab and Select Simulate to Folder choice. It opens Duplicate Items book Boxes.
 6.	Afterwards Dawn on OK fix
  
-**Technique 4:**An Skillful Solution- Division PST
+**Technique 4:** An Skillful Solution- Division PST
 
 The optimum way out to concord the problem is Metropolis PST information. It can be claimed as a unexceeded fermentable ingenuity to the problems of the users if their PST files size demarcation increases. So, let's bang a perception at the realizable features of Split Outook PST syllabus:
 1.	[Split PST file](http://www.split-pst.mergepstpro.com/) into small parts finished filler, mail, year filters
